@@ -1,0 +1,564 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+.main {
+    height: 800px;
+    width: 800px;
+    background-color: rgb(214, 153, 40);
+    margin: 0 auto;
+    position: relative;
+}
+ /*Bangladesh*/
+.bd {
+    height: 120px;
+    width: 200px;
+    background-color: rgb(6, 63, 28);
+    position: absolute;
+    top: 9%;
+    left: 14%;
+    transform: translate(-50%, -50%);
+}
+.red {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(255, 0, 0);
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+/*Japan*/
+.japan {
+    height: 120px;
+    width: 200px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 9%;
+    left: 42%;
+    transform: translate(-50%, -50%);
+}
+.lal {
+    height: 100px;
+    width: 100px;
+    background-color: rgb(255, 0, 0);
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+/*Italy*/
+.italy {
+    height: 120px;
+    width: 200px;
+    background-color: rgb(0, 140, 69);
+    position: absolute;
+    top: 9%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+}
+.white {
+    height: 120px;
+    width: 66.66px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 0%;
+    left: 33.33%;
+}
+.r1 {
+    height: 120px;
+    width: 66.66px;
+    background-color: rgb(255, 0, 0);
+    position: absolute;
+    top: 0%;
+    left: 66.66%;
+}
+/*germany*/
+.germany {
+    height: 120px;
+    width: 200px;
+    background-color: rgb(0, 0, 0);
+    position: absolute;
+    top: 30%;
+    left: 14%;
+    transform: translate(-50%, -50%);
+}
+.lal1 {
+    height: 50px;
+    width: 200px;
+    background-color: red;
+    position: absolute;
+    top: 39%;
+    left: 0%;
+}
+.yellow {
+    height: 40px;
+    width: 200px;
+    background-color: rgb(255, 255, 0);
+    position: absolute;
+    top: 66%;
+    left: 0%;
+}
+/*Brazil*/
+.brazil {
+    height: 120px;
+    width: 200px;
+    background-color: rgb(0, 156, 59);
+    position: absolute;
+    top: 30%;
+    left: 42%;
+    transform: translate(-50%, -50%);
+}
+.center1 {
+    height: 100px;
+    width: 120px;
+    background-image: url(../images/brazil-center.png);
+    background-repeat:no-repeat;
+    background-position:center;
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+}
+/*France*/
+.france {
+    height: 120px;
+    width: 170px;
+    background-color: rgb(0, 85, 164);
+    position: absolute;
+    top: 30%;
+    left: 68%;
+    transform: translate(-50%, -50%);
+}
+.sada1 {
+    height: 120px;
+    width: 90px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 0%;
+    left: 44.33%;
+}
+.r2 {
+    height: 120px;
+    width: 66.66px;
+    background-color: rgb(255, 0, 0);
+    position: absolute;
+    top: 0%;
+    left: 66.66%;
+}
+/*spain*/
+.spain {
+    height: 120px;
+    width: 200px;
+    background-color: rgb(198, 0, 0);
+    position: absolute;
+    top: 50%;
+    left: 14%;
+    transform: translate(-50%, -50%);
+}
+.komola {
+    height: 60px;
+    width: 200px;
+    background-color: orange;
+    position: absolute;
+    top: 27%;
+    left: 0%;
+}
+.spaincenter {
+    height: 90px;
+    width: 200px;
+    background-image: url(../images/spain-center.png);
+    background-repeat:no-repeat;
+    background-position:center;
+    position: absolute;
+    top: 16%;
+    left: -30%;
+}
+/*portugal*/
+.portugal {
+    height: 120px;
+    width: 200px;
+    background-color: hwb(3 1% 13%);
+    position: absolute;
+    top: 50%;
+    left: 42%;
+    transform: translate(-50%, -50%);
+}
+.green1 {
+    height: 120px;
+    width: 60px;
+    background-color: green;
+    position: absolute;
+    top: 0%;
+    left: 0%;
+}
+.center2 {
+    height: 120px;
+    width: 100px;
+    background-image: url(../images/portugal-center.png);
+    background-repeat:no-repeat;
+    background-position:center;
+    position: absolute;
+    top: 4%;
+    left: 5%;
+}
+/*pakistan*/
+.pakistan {
+    height: 120px;
+    width: 200px;
+    background-color: rgb(0, 102, 0);
+    position: absolute;
+    top: 50%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+}
+.sada2 {
+    height: 120px;
+    width: 60px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 0%;
+    left: 0%;
+}
+.pakistancenter {
+    height: 120px;
+    width: 100px;
+    background-image: url(../images/pakistan-center.png);
+    background-repeat:no-repeat;
+    background-position:center;
+    position: absolute;
+    top: 4%;
+    left: 30%;
+}
+/*saudi arabia*/
+.saudi {
+    height: 120px;
+    width: 200px;
+    background-color:  rgb(0, 84, 48);
+    position: absolute;
+    top: 70%;
+    left: 14%;
+    transform: translate(-50%, -50%);
+}
+.saudicenter {
+    height: 120px;
+    width: 200px;
+    background-image: url(../images/saudi-center.png);
+    background-repeat:no-repeat;
+    background-position:center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+/*England*/
+.england{
+    height: 120px;
+    width: 200px;
+    background-color: white;
+    position: absolute;
+    top: 70%;
+    left: 42%;
+    transform: translate(-50%, -50%);
+
+}
+.lomba{
+    height: 120px;
+    width: 50px;
+    background-color: red;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.side{
+    height:40px;
+    width: 200px;
+    background-color: red;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+/*canada*/
+
+.canada{
+    height: 120px;
+    width: 200px;
+    background-color: red;
+    position: absolute;
+    top: 70%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+}
+.sadapart{
+    height: 120px;
+    width: 120px;
+    background-color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.pata{
+     height: 120px;
+    width: 200px;
+    background-image: url(../images/pngwing.com\ \(1\).png);
+    background-repeat:no-repeat;
+    background-position:center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+/*afganistan*/
+.afg{
+    height: 120px;
+    width: 200px;
+    background-color: black;
+    position: absolute;
+    top: 90%;
+    left: 14%;
+    transform: translate(-50%, -50%);
+}
+.lalafg{
+    height: 120px;
+    width: 66.66px;
+    background-color: red;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.greenafg{
+    height: 120px;
+    width: 66.66px;
+    background-color: green;
+    position: absolute;
+    top: 50%;
+    left:150%;
+    transform: translate(-50%, -50%);
+}
+.afgcenter{
+    height: 120px;
+    width: 200px;
+    background-image: url(../images/afgcenter-removebg-preview\ \(1\).png);
+    background-repeat:no-repeat;
+    background-position:center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+/*albania*/
+.albania{
+    height: 120px;
+    width: 200px;
+    background-color: red;
+    position: absolute;
+    top: 90%;
+    left: 42%;
+    transform: translate(-50%, -50%);
+}
+.albaniacenter{
+    height: 120px;
+    width: 200px;
+    background-image: url(../images/albaniacenter.png);
+    background-repeat:no-repeat;
+    background-position:center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+/*china*/
+.china{
+     height: 120px;
+    width: 200px;
+    background-color: red;
+    position: absolute;
+    top: 90%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+}
+.chinastar{
+    height: 120px;
+    width: 200px;
+    background-image: url(../images/clipart2866213\ \(1\)\ \(1\).png);
+    background-repeat:no-repeat;
+    background-position:center;
+    position: absolute;
+    top: 30%;
+    left: 20%;
+    transform: translate(-50%, -50%);
+}
+.main2 {
+    height: 400px;
+    width: 800px;
+    background-color: rgb(214, 153, 40);
+    margin: 0 auto;
+    position: relative;
+}
+/*swiz*/
+.swiz {
+    height: 120px;
+    width: 120px;
+    background-color: red;
+    position: absolute;
+    top: 17%;
+    left: 12%;
+    transform: translate(-50%, -50%);
+}
+.side2 {
+    height: 30px;
+    width: 80px;
+    background-color: rgb(255, 255, 255);
+    position: absolute;
+    top: 41%;
+    left: 15%;
+}
+.lomba2 {
+    height: 80px;
+    width: 30px;
+    background-color: white;
+    position: absolute;
+    top: 18.33%;
+    left: 36%;
+}
+/*wales*/
+.wales{
+    height: 120px;
+    width: 200px;
+    background-color: white;
+    position: absolute;
+    top: 17%;
+    left: 42%;
+    transform: translate(-50%, -50%);
+}
+.green3{
+    height: 60px;
+    width: 200px;
+    background-color: rgb(19, 216, 19);
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.walesdragon{
+     height: 120px;
+    width: 200px;
+    background-image: url(../images/walesdragon.png);
+    background-repeat:no-repeat;
+    background-position:center;
+    position: absolute;
+    top: 49%;
+    left: 52%;
+    transform: translate(-50%, -50%);
+}
+/*australia*/
+.aus{
+    height: 120px;
+    width: 200px;
+    background-color: #012169;
+    position: absolute;
+    top: 17%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+}
+.ausstars{
+     height: 120px;
+    width: 200px;
+    background-image: url(../images/Gemini_Generated_Image_ge2ce4ge2.png);
+    background-repeat:no-repeat;
+    background-position:center;
+    position: absolute;
+    top: 49%;
+    left: 52%;
+    transform: translate(-50%, -50%);
+}
+.ausuppor{
+      height: 120px;
+    width: 200px;
+    background-image: url(../images/auskolla.png);
+    background-repeat:no-repeat;
+    background-position:center;
+    position: absolute;
+    top: 24%;
+    left: 20%;
+    transform: translate(-50%, -50%);
+}
+/* Palestine */
+.palestine{
+    height:120px;
+    width:200px;
+    background:black;
+    position:absolute;
+    top:70%;
+    left:42%;
+    transform:translate(-50%,-50%);
+    overflow:hidden;
+}
+.sada3{
+    height:40px;
+    width:200px;
+    background:white;
+    position:absolute;
+    top:40px;
+    left:0;
+}
+.green2{
+    height:40px;
+    width:200px;
+    background:green;
+    position:absolute;
+    bottom:0;
+    left:0;
+}
+.lal2{
+    width:0;
+    height:0;
+    border-top:60px solid transparent;
+    border-bottom:60px solid transparent;
+    border-left:80px solid red;
+    position:absolute;
+    left:0;
+    top:0;
+    z-index:10;
+}
+.text{
+    height: 60px;
+    width: 80px;
+    background-color: aqua;
+     position: absolute;
+    top: 70%;
+    left: 63%;
+    transform: translate(-50%, -50%);
+}
+.text h3{
+    color:rgb(107, 11, 87);
+}
+.morocco{
+     height: 120px;
+    width: 200px;
+    background-color: red;
+    position: absolute;
+    top: 70%;
+    left: 14%;
+    transform: translate(-50%, -50%);
+}
+.mcenter{
+    height: 120px;
+    width: 200px;
+    background-image: url(../images/morocco.png);
+    background-repeat:no-repeat;
+    background-position:center;
+    position: absolute;
+    top: 50%;
+    left:50%;
+    transform: translate(-50%, -50%);
+}
+ 
+/*Flag */
+
